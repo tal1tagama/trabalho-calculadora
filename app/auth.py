@@ -56,3 +56,4 @@ async def get_usuario_atual(token: str):
         raise credenciais_exception
 
     return usuario
+

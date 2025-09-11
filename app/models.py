@@ -26,3 +26,4 @@ class UsuarioCadastro(BaseModel):
     cep: str
     numero: str
     complemento: str
+
